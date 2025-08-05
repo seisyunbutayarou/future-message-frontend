@@ -1,0 +1,119 @@
+body {
+  width: 100%;       /* 画面の幅の80% */
+  height: 100vh;      /* 画面の高さの60% */
+  text-align:center; 
+  background-color: #fdf7f1;
+  display: flex;
+  justify-content: center; /* 横方向中央 */
+  
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.error {
+  color: red;
+  font-size: 1.6vh;
+  min-height: 3vh;
+  margin: 0;
+  visibility: hidden; /* 初期状態では非表示 */
+}
+
+.error.visible {
+  visibility: visible; /* エラーがあるときだけ表示 */
+}
+
+
+.title1 {
+  text-align: center;
+  color: #0a0101;
+  cursor: default;
+  display: flex;
+  justify-content: center;
+  font-size: 7vh;
+  font-weight: 500;
+  padding-top: 28%;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1;
+  text-shadow: 0 0 4px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+}
+
+.title2 {
+  text-align: center;
+  color: #0a0101;
+  cursor: default;
+  font-size: 8.3vh;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 5%;
+  line-height: 1;
+  text-shadow: 0 0 4px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+}
+
+
+.email{
+  width: 100%;
+  padding: 4%;
+  padding-left: 6%;
+  box-sizing:border-box;
+  margin:5% auto 3% auto; /* 上・左右・下の順で中央揃え */
+  border: 1px solid #ccc;
+  border-radius: 2vh;
+  font-size: 3vh;
+  display: block;
+}
+
+.password{
+  display: flex;
+  justify-content: center;
+  width: 80%;
+  padding: 4%;
+  padding-left: 6%;
+  margin: auto auto 3% auto;
+  border: 1px solid #ccc;
+  border-radius: 2vh;
+  font-size: 3vh;
+  display: block;
+}
+
+.button{
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  padding: 4%;
+  padding-left: 6%;
+  margin: 3% auto 3% auto;
+  display: block;
+  border: none;
+  text-decoration: none; 
+  color: white;
+  background-color: #5297e6;
+  border-radius: 2vh;
+  font-size: 3vh;
+}
+
+button:hover {
+  background: #2f5aa5; 
+}
+
+.link{
+  text-decoration: none; 
+}
+
+.loginbutton{
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  padding: 5%;
+  padding-left: 6%;
+  margin: 12% auto auto auto;
+  display: block;
+  border: 1px solid #ccc;
+  text-decoration: none; 
+  color: #5297e6;
+  background-color: white;
+  border-radius: 2vh;
+  font-size: 3vh;
+  font-weight: 500;
+}

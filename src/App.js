@@ -1,24 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Welcome from './pages/Welcome';
+import Login from './pages/Login';
+import Signup from './pages/Signup';
+import Newpage from './pages/Newpage';
+import Messagedpage from './pages/Messagedpage';
+import { UserProvider } from './contexts/usercontexts';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <UserProvider>
+      <Router>
+        <Routes>
+          <Route path="/" element={<Welcome />} />
+          <Route path="/new" element={<Login />} />
+          <Route path="/messages" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/new/page" element={<Newpage />} />
+          <Route path="/messages/page" element={<Messagedpage />} />
+        </Routes>
+      </Router>
+    </UserProvider>
   );
 }
 

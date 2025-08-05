@@ -1,0 +1,18 @@
+/* src/components/Hello.css */
+.text {
+  color: #2e8b57;         /* 緑っぽい色 */
+  font-family: 'Arial';  /* フォント */
+  font-weight: bold;     /* 太字 */
+}
+.hightlight {
+  background-color: yellow;
+  padding: 8px;
+}
+.myButton {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}

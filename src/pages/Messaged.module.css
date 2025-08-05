@@ -1,0 +1,136 @@
+
+
+.pageWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.button {
+  background-color: #5297e6;
+  color: white;
+  font-size: 2vh;
+  margin-top: 5%;
+  border-width: 1px;
+  border-color: #d7d8d8;
+  height: 7vh;
+  width: 60vw;
+  border-radius: 1vh;
+}
+
+.messageContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.messagecard summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0;
+  
+}
+
+.messagecard summary::-webkit-details-marker {
+  display: none;
+}
+
+.messagecard[open] {
+  position: fixed;
+  top: 50%;
+  left: 50%;      
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  border-radius: 2vh;
+}
+
+.scroll {
+  height: 10vh;
+  width: 80vw;
+  overflow-y: hidden;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 3vh;
+}
+
+.messagecard[open] .scroll {
+  overflow-y: auto;
+  width: 80vw;       /* 幅を画面の80%に */
+  height: 75vh;
+}
+
+.small {
+  display: block;
+  text-align: left;
+  padding-left: 3%;
+  font-weight: 500;
+  width: 25%;
+  border-bottom: 1px solid #333;
+}
+
+.title{
+  
+  font-size: 2vh;
+  margin: auto;
+  width: 60%;
+  min-height: 3vh;
+  border-bottom: 1px solid #333;
+  padding-top: 6%;
+  margin-bottom: 6%;
+}
+
+.message {
+  display: block;
+  text-align: left;
+  padding-left: 3%;
+  font-size: 2vh;
+  text-decoration: underline;
+  text-decoration-color: #858585;
+  line-height: 1.6;
+}
+
+@media (orientation: landscape) {
+
+  .button {
+    font-size: 4vh;
+    margin-top: 5%;
+    height: 7vh;
+    width: 30vw;
+  }
+
+  .scroll {
+    height: 30vh;
+    width: 25vw;
+    overflow-y: hidden;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3vh;
+  }
+  .messagecard[open] .scroll {
+    height: 80vh; /* 横長画面用の高さ調整など */
+    width: 80vw;  /* 横長画面用の幅調整 */
+  }
+
+  .small {
+    font-size: 2vh;
+    width: 27%;
+    border-bottom: 1px solid #333;
+  }
+
+  .title {
+    font-size: 4vh;
+    width: 40%;
+  }
+
+  .message {
+    font-size: 2.5vh;
+  }
+}

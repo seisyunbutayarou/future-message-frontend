@@ -1,0 +1,76 @@
+html {
+  text-align: center;
+  height: 100%;
+  
+  overflow-x: hidden;
+
+}
+.body {
+  min-height: 100%;
+  text-align: center;
+  background-color:rgb(110, 132, 199);
+  
+  overflow-x: hidden;
+
+}
+
+.title1 {
+  text-align: center;
+  color: #f0f8ff;
+  cursor: default;
+  font-size: 7vh;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 28%;
+  line-height: 1;
+  text-shadow: 0 0 4px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+}
+
+.title2 {
+  text-align: center;
+  color: #f0f8ff;
+  cursor: default;
+  font-size: 8.5vh;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1;
+  text-shadow: 0 0 4px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+}
+
+.catchphrase {
+  text-align: center;
+  color: #f0f8ff;
+  cursor: default;
+  font-weight: 300;
+  font-size: 2.5vh;
+  line-height: 1;
+  text-shadow: 0 0 2px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+}
+
+.buttongroup {
+  display: flex;
+  flex-direction: column; /* 子要素を縦方向に並べる */
+  align-items: center;     /* 中央揃えにする */
+}
+
+.buttongroup button {
+  font-weight: 400;
+  margin: 3% 0 3% 0;           /* 上下に余白をつける（左右はなし） */
+  padding: 5% 5%;
+  text-align: center;
+  font-size: 3vh;
+  border: none;
+  background-color: rgb(45, 87, 151);
+  color: #f0f8ff;
+  background: linear-gradient(to right, #98c0e4, #4380e9);
+  border-radius: 5vh;
+  cursor: pointer;
+  text-shadow: 0 0 2px #f5f9ff, 0 0 2px #0b4ab6, 0 0 2px #1a4ca1;
+  width: 55vh;             /* ボタンの幅を統一（任意） */
+}
+
+.buttongroup button:hover {
+  background: #2f5aa5; 
+}
